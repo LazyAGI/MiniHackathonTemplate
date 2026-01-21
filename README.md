@@ -1,0 +1,2 @@
+# MiniHackathonTemplate
+Template of MiniHackathon
